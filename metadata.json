@@ -1,0 +1,5 @@
+{
+  "name": "AI Sculpture Image Editor",
+  "description": "An AI-powered tool to transform your images into stunning sculptures. Upload an image, choose from various materials and artistic styles, refine with text prompts, and control lighting to generate unique, sculpture-like representations.",
+  "requestFramePermissions": []
+}
